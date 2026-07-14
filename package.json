@@ -1,0 +1,17 @@
+{
+  "name": "Task-Management-Rest-API",
+  "version": "1.0.0",
+  "description": "build restfult APIs using get,post,patch,delete,put method",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
